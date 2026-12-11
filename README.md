@@ -1,6 +1,6 @@
 # Jayaram Vadigineni — Portfolio
 
-A responsive portfolio with a CSS 3D orbital hero, custom project artwork, smooth reveals, project category filters, accessible project-detail dialogs, and a persistent reduced-motion toggle.
+A personal portfolio in warm ivory, forest green, and terracotta. Features a real portrait, editorial typography, custom project artwork, subtle reveals, project category filters, accessible project-detail dialogs, and a persistent reduced-motion toggle.
 
 **Live:** https://jayaram-portfolio-beta.vercel.app/
 
